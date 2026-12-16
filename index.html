@@ -14,77 +14,73 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400;1,600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/site.css" />
   </head>
   <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
-    <main id="main-content" class="page-main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow">Floral atelier</p>
-            <h1 id="hero-title">Seasonal flowers, tied with a soft hand.</h1>
-            <p class="lede">A small atelier working with the week flower market, arranging bouquets in burgundy, blush, and warm cream for everyday rooms and quiet gifts.</p>
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="pages/bouquets.html">Browse bouquets</a>
-              <a class="btn btn--ghost" href="pages/seasonal.html">Read seasonal notes</a>
-            </div>
-          </div>
-          <div class="hero__media" style="--tint: #f6e4e4">
-            <img src="assets/images/items/velvet-rose-bouquet.png" alt="Velvet Rose Bouquet" width="720" height="720" decoding="async" />
-            <span class="badge">Signature</span>
+        <main id="main-content" class="page-main" tabindex="-1">
+      <section class="fl-ribbon" aria-label="Studio announcements">
+        <span>Market fresh</span><span>Tuesday + Friday</span><span>Local delivery</span><span>Hand-tied at the bench</span>
+      </section>
+      <section class="fl-cover" aria-labelledby="hero-title">
+        <div class="fl-cover__copy">
+          <p class="eyebrow">Floral atelier</p>
+          <h1 id="hero-title">Seasonal flowers, tied with a soft hand.</h1>
+          <p class="lede">A small atelier working with the week flower market, arranging bouquets in burgundy, blush, and warm cream for everyday rooms and quiet gifts.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="pages/bouquets.html">Browse bouquets</a>
+            <a class="btn btn--ghost" href="pages/seasonal.html">Read seasonal notes</a>
           </div>
         </div>
+        <figure class="fl-cover__figure" style="--tint: #f6e4e4">
+          <img src="assets/images/items/velvet-rose-bouquet.png" alt="Velvet Rose Bouquet" width="720" height="720" decoding="async" />
+          <figcaption><strong>Signature</strong> Velvet Rose Bouquet tied this morning</figcaption>
+        </figure>
+        <dl class="fl-cover__facts"><div><dt>Market run</dt><dd>Tuesday and Friday</dd></div><div><dt>Studio</dt><dd>By appointment</dd></div><div><dt>Delivery</dt><dd>Local, same day</dd></div></dl>
       </section>
-
-      <section class="section" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Featured</p>
+      <section class="fl-salon" aria-labelledby="featured-title">
+        <div class="fl-salon__label"><span>01</span><p>This week<br />at the bench</p></div>
+        <div class="fl-salon__main">
+          <div class="section-heading">
             <h2 id="featured-title">Start with three Vine &amp; Velvet picks.</h2>
+            <a class="text-link" href="pages/bouquets.html">View all bouquets</a>
           </div>
-          <a class="text-link" href="pages/bouquets.html">View all</a>
-        </div>
-        <div id="featured-grid" class="item-grid item-grid--three"></div>
-      </section>
-
-      <section class="story-band" aria-labelledby="story-title">
-        <div class="story-band__inner">
-          <div>
-            <p class="eyebrow">About the Vine &amp; Velvet list</p>
-            <h2 id="story-title">A short list, tied when the flowers arrive.</h2>
-            <p>We buy limited quantities each market morning and arrange what is freshest. Nothing sits in cold storage for a week; the list changes with the stems.</p>
-            <a class="text-link" href="pages/journal.html">Read the studio journal</a>
-          </div>
-          <dl class="fact-row"><div><dt>Market run</dt><dd>Tuesday and Friday</dd></div><div><dt>Studio</dt><dd>By appointment</dd></div><div><dt>Delivery</dt><dd>Local, same day</dd></div></dl>
+          <div id="featured-grid" class="item-grid item-grid--three"></div>
         </div>
       </section>
-
-      <section class="section" aria-labelledby="home-journal-title">
+      <section class="fl-notes" aria-labelledby="fl-notes-title">
+        <div class="fl-notes__head"><p class="eyebrow">Care notes</p><h2 id="fl-notes-title">Three stems, three habits.</h2></div>
+        <div class="fl-notes__list">
+          <article><span>01</span><h3>Trim at an angle</h3><p>Cut two centimetres from each stem and refresh the water every other day.</p></article>
+          <article><span>02</span><h3>Keep them cool</h3><p>Morning light is kind to petals. Radiators and fruit bowls are not.</p></article>
+          <article><span>03</span><h3>Lift tired blooms</h3><p>Remove one soft stem early so the rest of the bunch stays crisp.</p></article>
+        </div>
+      </section>
+      <section class="fl-studio" aria-labelledby="story-title">
+        <div class="fl-studio__statement">
+          <p class="eyebrow">About the list</p>
+          <h2 id="story-title">A short list, tied when the flowers arrive.</h2>
+          <p>We buy limited quantities each market morning and arrange what is freshest. Nothing sits in cold storage for a week; the list changes with the stems.</p>
+          <a class="text-link" href="pages/journal.html">Read the studio journal</a>
+        </div>
+        <p class="fl-studio__aside">Flowers change with the market, so the bench list is short and honest. When a stem is gone, it waits for the next Tuesday run.</p>
+      </section>
+      <section class="fl-journal" aria-labelledby="home-journal-title">
         <div class="section-heading">
-          <div>
-            <p class="eyebrow">Studio journal</p>
-            <h2 id="home-journal-title">Notes from the flower bench.</h2>
-          </div>
+          <div><p class="eyebrow">Studio journal</p><h2 id="home-journal-title">Notes from the flower bench.</h2></div>
           <a class="text-link" href="pages/journal.html">Read all notes</a>
         </div>
         <div id="journal-preview" class="journal-preview"></div>
       </section>
-
-      <section class="visit-band" aria-labelledby="visit-title">
-        <div class="visit-band__inner">
-          <div>
-            <p class="eyebrow">Visit</p>
-            <h2 id="visit-title">Send flowers with a handwritten note.</h2>
-            <p>Tell us the occasion and the room colours, and we will match a bouquet from the morning bench.</p>
-          </div>
-          <div class="visit-band__meta">
-            <div><span>Order cut-off</span><strong>11:00 same day</strong></div><div><span>Delivery</span><strong>Local 10 km</strong></div>
-            <a class="btn btn--primary btn--sm" href="pages/delivery.html">Read delivery notes</a>
-          </div>
+      <section class="fl-invite" aria-labelledby="visit-title">
+        <div class="fl-invite__panel">
+          <p class="eyebrow">Send flowers</p>
+          <h2 id="visit-title">Send flowers with a handwritten note.</h2>
+          <p>Tell us the occasion and the room colours, and we will match a bouquet from the morning bench.</p>
+          <div class="fl-invite__meta"><div><span>Order cut-off</span><strong>11:00 same day</strong></div><div><span>Delivery</span><strong>Local 10 km</strong></div><a class="btn btn--primary btn--sm" href="pages/delivery.html">Read delivery notes</a></div>
         </div>
       </section>
     </main>

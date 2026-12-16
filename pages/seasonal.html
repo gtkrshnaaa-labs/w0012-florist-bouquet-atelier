@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seasonal Guide | Vine &amp; Velvet</title>
+    <meta name="description" content="Design stock florist atelier site with seasonal bouquets, care notes, delivery info, and an order tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400;1,600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="seasonal" data-nav="seasonal">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">What is in season</p>
+        <h1>Flowers by the month, not the warehouse.</h1>
+        <p class="lede">A short guide to what the studio is using and how we plan the week.</p>
+      </section>
+      <section class="section info-section" aria-label="Seasonal Guide">
+        <div class="info-block">
+          <h2>This month on the bench</h2>
+          <p>Wine and blush tones dominate late autumn with dahlias, garden roses, and the first ranunculus.</p>
+          <div class="info-cards"><article class="info-card"><h3>Burgundy</h3><p>Garden roses, gerbera, astrantia, plum foliage.</p></article><article class="info-card"><h3>Blush and cream</h3><p>Dahlias, lisianthus, cosmos, soft ferns.</p></article><article class="info-card"><h3>Dried and lasting</h3><p>Air-dried roses, seed heads, and wheat grass.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>How the list changes</h2>
+          <p>We buy small quantities twice a week. If a flower is not fresh on market morning, the bouquet waits for the next run.</p>
+          <ul class="info-list"><li>Market runs Tuesday and Friday</li><li>Peony and ranunculus windows are short</li><li>Dried bunches are made from the week extra stems</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Custom colour requests</h2>
+          <p>Tell us the room, occasion, and palette, and we will build a hand-tied bouquet from what is freshest that morning.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

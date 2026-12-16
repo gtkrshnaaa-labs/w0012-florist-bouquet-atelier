@@ -26,16 +26,16 @@
     "title": "Vine & Velvet Floral Atelier complete site from PRD",
     "summary": "Design stock florist atelier site with seasonal bouquets, care notes, delivery info, and an order tray.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:37:56.736591Z",
-    "sealed_at": "2026-12-16T12:37:56.736591Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:51:07.892156Z",
+    "sealed_at": "2026-12-16T21:51:07.892156Z"
   },
   "project": {
     "name": "Vine & Velvet Floral Atelier",
     "path": "w0012-florist-bouquet-atelier",
     "branch": "devv",
-    "commit": "b4849d908397a3d75b3e4525352a244de51b3977",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "9808fe342bcf22cecb09b11992d9e7c57f0c251d",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d5668e3c8f5a1c3665399a8444b60dc4ca1fd7e8c11a13aa72ba6efb61315c02",
-      "bytes": 322740
+      "sha256": "9410ead331e3f097cd3d3a795067b39cb941e2fe71a7ab5c8951c3bbe0112c91",
+      "bytes": 345762
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "065ca33e95020bb79119d9c7544c59c4dcc7cbc8d11aaf89f33e8ed127230e2e",
-      "bytes": 223623
+      "sha256": "3a9217de84e7efd8c89bd75987ab199a49f1f0cdfb5254e3685d01372b8e2f5c",
+      "bytes": 254610
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/bouquets.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "268e70a9985295447e44d92b3a073d8867bfba97b80e6a90df248b789cbe6309",
-      "bytes": 274392
+      "sha256": "3e46b4c6f3f4fc9c8ad568f4b08ef7ea1740317954a09ab46669a1d01f9126a9",
+      "bytes": 218050
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/bouquets.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2020c5f8e78c60cbb11b912dc4980de185ea5db0752a8d2981d3468ba1595ade",
-      "bytes": 191692
+      "sha256": "40bf4940e3f817c0d22338b08cb7cad9e0897b3cd47221d9d838e25a1b68d81d",
+      "bytes": 169449
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/bouquets.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c58d094f55a3216fe969248cdb7aeb295360dabff4b4835713c554be75ea761e",
-      "bytes": 115676
+      "sha256": "5d66c78a3c7a45217a0e9e8a9dee21c96bc4f8bd93ccb04e292438d7d9459e77",
+      "bytes": 100921
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/bouquets.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b9ba602df94c3a9fc8f430862e22c6705f939b9eae32a713aa287cf657f0469f",
-      "bytes": 143762
+      "sha256": "fda6b439d2fb5058570f7d687b82e78c72285b848a7a70879698cbe1fca2fc7a",
+      "bytes": 113287
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/bouquets.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "284c79d6f6c3b8f7832a79d85d14f9410705511221c56cf0ae6944308d6ecb65",
-      "bytes": 102804
+      "sha256": "a7e8c885f0783eca9494436a8468575c5f3990bbc981f5f9affd29b69d904f95",
+      "bytes": 91893
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/bouquets.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "521c4db35e6bbff70e16394df2e874b4d088e3e75a131ce6970f6ff87ad0183b",
-      "bytes": 59644
+      "sha256": "7bdb76aefce22c5f9f7513643682789eebfe8ee9a4ba649b5d0147055ceb44d0",
+      "bytes": 86879
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/bouquets.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "429952b1f5e1f5b0da078e44302527795d16126ae66efaa2332f807a5165fcc0",
-      "bytes": 49754
+      "sha256": "ce3db8e402502fb57cf0d47b73dce5c069e7e366d48a71bf483c325378b0c850",
+      "bytes": 86138
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/bouquets.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a5bbfaa890285be160331f5ea66b21f4d966104ff1e51c173a581a40c51a4aa7",
-      "bytes": 48655
+      "sha256": "e164a11861193c980bc503c609a2aa0d4726941182707f6d21a1f186942159f9",
+      "bytes": 83061
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/bouquets.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9578afad572f12048856f34077842c474c9d50ad2d0a7151d06499097a369a7d",
-      "bytes": 299716
+      "sha256": "161608347312ac062f7218dc0c40a8d4b7b5fc400ffc0f874ec4e21f702d586b",
+      "bytes": 219019
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/bouquets/velvet-rose-bouquet.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "71c240490ff54cec71c1c552738c1d8746469dcb3c5c130a6498a1397c06d772",
-      "bytes": 207884
+      "sha256": "df66c5fad4b236d8b141183a90541b254a0d5e2b0f1bad9bbd69acb183db6949",
+      "bytes": 216812
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/bouquets/velvet-rose-bouquet.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "03f94c67cc99fbcecd5916575db741a01a03ff73300747cb3c2cbc5462e9f2b8",
-      "bytes": 172874
+      "sha256": "ecf4f49cf27aabb3bc300845745e861603798e5be8f4c732b0b75b8349d7619a",
+      "bytes": 169844
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "15b9006160b7c4bf84f5a814e73bb2ee6ed0c63f6909ea6969a12107a0ad6ea9",
-      "bytes": 178671
+      "sha256": "12534ffd1487f274300c5b366bc41dfdc3834b397f0b433d633d1a36e506df0f",
+      "bytes": 165800
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/market-morning.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "742aef3dc1c31c4e9d53a4e26efccbc83d0a074117b9f180b1ffdb659c0fddd3",
-      "bytes": 129142
+      "sha256": "e18c4ba65d3bbb4a48e545f52c6e76832d4ef8961d83f3bb61104447ab8ff55a",
+      "bytes": 132426
     },
     {
       "id": "seasonal-desktop",
       "file": "16-seasonal-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-seasonal-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-seasonal-desktop.jpg",
       "state": "desktop",
       "page": "/pages/seasonal.html",
       "feature": "seasonal",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "da19f5c3670888b6b1a2610592b14f4194af57c04af821a2e225e5abdf1b354a",
-      "bytes": 145415
+      "sha256": "4057b55fdff0fd888797b8f496d26f043809c0781bfc6b867dfea3085b7fd559",
+      "bytes": 138042
     },
     {
       "id": "delivery-desktop",
       "file": "17-delivery-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-delivery-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-delivery-desktop.jpg",
       "state": "desktop",
       "page": "/pages/delivery.html",
       "feature": "delivery",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4483f1c8abbf9337a4bcb5516d067369353701de0c514ee487c06feeb411cafc",
-      "bytes": 140970
+      "sha256": "60f7e19aa32129c6e156d240377b01a5e9f5a92bfc86e5c07dec1108d600df7b",
+      "bytes": 130510
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:37:56.736591Z",
-    "markdownSha256": "dda7b5c282ec572a892f20a9cb0f3f7ee6b508450b3cd72072e5a987d73ae14c",
-    "pdfSha256": "444ee7c63c70263b3a12bcd45612317884157fd06d78a91eadb6f11c8971f04d",
-    "seal": "99f95532a270f8add82db8704454cd6d8fd8872b55a1afd6dba465f5ad77c31a"
+    "runAt": "2026-12-16T21:51:07.892156Z",
+    "markdownSha256": "aa069b32d5daf7ff2b282f69726299a1de59a20afb2e84363c2c8ff48205bf3d",
+    "pdfSha256": "64cc55b6cae7a4a31fe00a098cdfae61083b22de0f0840df591e17aadcf24c70",
+    "seal": "4405c1f50b0e165e8f9617068069e8163300ca16f88fb65f30cfe144b8196029"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:37:56.736591Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:51:07.892156Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "99f95532a270f8add82db8704454cd6d8fd8872b55a1afd6dba465f5ad77c31a",
+    "digest": "4405c1f50b0e165e8f9617068069e8163300ca16f88fb65f30cfe144b8196029",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

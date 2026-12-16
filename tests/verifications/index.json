@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Vine & Velvet Floral Atelier",
+  "updated_at": "2026-12-16T12:37:57.686613Z",
+  "packages": [
+    {
+      "id": "task-002-florist-bouquet-atelier",
+      "path": "tasks/task-002-florist-bouquet-atelier",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "99f95532a270f8add82db8704454cd6d8fd8872b55a1afd6dba465f5ad77c31a"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-16T12:37:57.686613Z",
+  "project": "Vine & Velvet Floral Atelier",
+  "packages": [
+    {
+      "id": "task-002-florist-bouquet-atelier",
+      "path": "tasks/task-002-florist-bouquet-atelier",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "99f95532a270f8add82db8704454cd6d8fd8872b55a1afd6dba465f5ad77c31a"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 11,
+    "tests_total": 11,
+    "accessibility_violations": 0
+  },
+  "seal": "efb34da35fa69d24ca30d4bb66ff337db1191b211e013b7fe22890e0c3c1e6cb"
+}

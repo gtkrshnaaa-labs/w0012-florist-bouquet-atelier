@@ -15,7 +15,7 @@
       "Most of the studio list is decided before the first coffee. What we cannot find fresh simply waits for next week."
     ],
     "related": "velvet-rose-bouquet",
-    "image": "assets/images/items/velvet-rose-bouquet.png"
+    "image": "assets/images/items/velvet-rose-bouquet.jpg"
   },
   {
     "slug": "keeping-stems-happy",
@@ -30,7 +30,7 @@
       "If a stem starts to soften, remove it rather than changing the whole arrangement. One tired bloom drags the bunch down visually and in the water."
     ],
     "related": "blush-peony-tie",
-    "image": "assets/images/items/blush-peony-tie.png"
+    "image": "assets/images/items/blush-peony-tie.jpg"
   },
   {
     "slug": "why-we-keep-a-short-list",
@@ -45,7 +45,7 @@
       "The list changes with the market, so a bouquet appears and leaves. The few firm favourites stay while their stems are good."
     ],
     "related": "wine-market-tie",
-    "image": "assets/images/items/wine-market-tie.png"
+    "image": "assets/images/items/wine-market-tie.jpg"
   },
   {
     "slug": "wrapping-a-hand-tie",
@@ -60,7 +60,7 @@
       "The final check is balance: the bouquet should stand still when set down and look the same from either side."
     ],
     "related": "white-meadow-tie",
-    "image": "assets/images/items/white-meadow-tie.png"
+    "image": "assets/images/items/white-meadow-tie.jpg"
   }
 ];
 })(window.VineVelvetApp = window.VineVelvetApp || {});

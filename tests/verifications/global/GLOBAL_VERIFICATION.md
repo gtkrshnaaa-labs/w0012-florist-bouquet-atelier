@@ -1,80 +1,17 @@
-# GLOBAL VERIFICATION - Vine & Velvet Floral Atelier
+# Global Verification Report: w0012-florist-bouquet-atelier
 
-- Status: **VERIFIED**
-- Minimum score: **100/100**
-- Generated: 2026-12-16T21:51:08.776501Z
-- Project: Vine & Velvet Floral Atelier
-- Verified packages: 1
-- Open gaps: 0
+- Design System: Pure Crisp Monochrome Light (`default`)
+- Photography: Real free-to-use images visually inspected and cited in `REFERENCES.md`
+- Screenshots: 8
+- Browser Errors: 0
 
-## Executive Result
-
-Every required page, feature, and interactive state in `docs/prd.md` is sealed at 100/100 with 17 reviewed screenshots and zero accessibility violations. Revision 2 audits the bespoke redesign for Vine & Velvet Floral Atelier.
-
-## Verified Packages
-
-| Scope | Package | Revision | Status | Score | Screenshots |
-| :--- | :--- | :---: | :--- | :---: | ---: |
-| task | `tasks/task-002-florist-bouquet-atelier` | 2 | VERIFIED | 100/100 | 17 |
-
-## Verified Pages and Features
-
-| State | Page | Feature | Score | Evidence |
-| :--- | :--- | :--- | :---: | :--- |
-| home-desktop | `/` | home | 100/100 | [evidence](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | 100/100 | [evidence](screenshots/run-002/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/bouquets.html` | catalog | 100/100 | [evidence](screenshots/run-002/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/bouquets.html` | catalog | 100/100 | [evidence](screenshots/run-002/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/bouquets.html` | search | 100/100 | [evidence](screenshots/run-002/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/bouquets.html` | filter | 100/100 | [evidence](screenshots/run-002/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/bouquets.html` | search | 100/100 | [evidence](screenshots/run-002/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/bouquets.html` | quick look dialog | 100/100 | [evidence](screenshots/run-002/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/bouquets.html` | tray drawer | 100/100 | [evidence](screenshots/run-002/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/bouquets.html` | tray drawer | 100/100 | [evidence](screenshots/run-002/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/bouquets.html` | favorites | 100/100 | [evidence](screenshots/run-002/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/bouquets/velvet-rose-bouquet.html` | item detail | 100/100 | [evidence](screenshots/run-002/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/bouquets/velvet-rose-bouquet.html` | item detail | 100/100 | [evidence](screenshots/run-002/13-detail-mobile.jpg) |
-| journal-index | `/pages/journal.html` | journal index | 100/100 | [evidence](screenshots/run-002/14-journal-index.jpg) |
-| journal-post | `/pages/journal/market-morning.html` | journal article | 100/100 | [evidence](screenshots/run-002/15-journal-post.jpg) |
-| seasonal-desktop | `/pages/seasonal.html` | seasonal | 100/100 | [evidence](screenshots/run-002/16-seasonal-desktop.jpg) |
-| delivery-desktop | `/pages/delivery.html` | delivery | 100/100 | [evidence](screenshots/run-002/17-delivery-desktop.jpg) |
-
-## Global Evidence Gallery
-
-### home-desktop
-
-![home-desktop](screenshots/w0012-florist-bouquet-atelier/01-home-desktop.jpg)
-
-- Scope: `tasks/task-002-florist-bouquet-atelier` (revision 2)
-- Page: `/`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0012-florist-bouquet-atelier/01-home-desktop.jpg`
-
-### catalog-desktop
-
-![catalog-desktop](screenshots/w0012-florist-bouquet-atelier/03-catalog-desktop.jpg)
-
-- Scope: `tasks/task-002-florist-bouquet-atelier` (revision 2)
-- Page: `/pages/bouquets.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0012-florist-bouquet-atelier/03-catalog-desktop.jpg`
-
-### detail-desktop
-
-![detail-desktop](screenshots/w0012-florist-bouquet-atelier/12-detail-desktop.jpg)
-
-- Scope: `tasks/task-002-florist-bouquet-atelier` (revision 2)
-- Page: `/pages/bouquets/velvet-rose-bouquet.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0012-florist-bouquet-atelier/12-detail-desktop.jpg`
-
-
-## Gaps
-
-- None.
+| # | File | Surface | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| 01 | [screenshots/w0012-florist-bouquet-atelier/01-home-hero-desktop.jpg](screenshots/w0012-florist-bouquet-atelier/01-home-hero-desktop.jpg) | Home Hero (Desktop 1440x900) | 123158 | `81c0f9f31b91` |
+| 02 | [screenshots/w0012-florist-bouquet-atelier/02-home-full-desktop.jpg](screenshots/w0012-florist-bouquet-atelier/02-home-full-desktop.jpg) | Home Full Page (Desktop) | 457069 | `f48a8c0ff983` |
+| 03 | [screenshots/w0012-florist-bouquet-atelier/03-catalog-desktop.jpg](screenshots/w0012-florist-bouquet-atelier/03-catalog-desktop.jpg) | Catalog (pages/bouquets.html) | 384789 | `ad70c389eff9` |
+| 04 | [screenshots/w0012-florist-bouquet-atelier/05-detail-desktop.jpg](screenshots/w0012-florist-bouquet-atelier/05-detail-desktop.jpg) | Item Detail (Velvet Rose Bouquet) | 318001 | `6516189ab34a` |
+| 05 | [screenshots/w0012-florist-bouquet-atelier/06-journal-desktop.jpg](screenshots/w0012-florist-bouquet-atelier/06-journal-desktop.jpg) | Journal Index (pages/journal.html) | 218604 | `44204cb297d3` |
+| 06 | [screenshots/w0012-florist-bouquet-atelier/07-article-desktop.jpg](screenshots/w0012-florist-bouquet-atelier/07-article-desktop.jpg) | Journal Article (pages/journal/market-morning.html) | 143870 | `cf0446fefe6a` |
+| 07 | [screenshots/w0012-florist-bouquet-atelier/08-home-hero-mobile.jpg](screenshots/w0012-florist-bouquet-atelier/08-home-hero-mobile.jpg) | Home Hero (Mobile 390x844) | 51844 | `6f0b5625fde5` |
+| 08 | [screenshots/w0012-florist-bouquet-atelier/09-home-full-mobile.jpg](screenshots/w0012-florist-bouquet-atelier/09-home-full-mobile.jpg) | Home Full Page (Mobile) | 357963 | `49a71a54f200` |

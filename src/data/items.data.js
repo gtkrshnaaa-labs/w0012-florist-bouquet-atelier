@@ -19,8 +19,8 @@
       "Medium hand-tied",
       "5 to 7 days"
     ],
-    "tint": "#f6e4e4",
-    "image": "assets/images/items/velvet-rose-bouquet.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/velvet-rose-bouquet.jpg",
     "facts": [
       [
         "Flowers",
@@ -77,8 +77,8 @@
       "Large hand-tied",
       "4 to 6 days"
     ],
-    "tint": "#fbe9e6",
-    "image": "assets/images/items/blush-peony-tie.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/blush-peony-tie.jpg",
     "facts": [
       [
         "Flowers",
@@ -135,8 +135,8 @@
       "Low 24 cm",
       "5 days"
     ],
-    "tint": "#f7efe4",
-    "image": "assets/images/items/cream-dahlia-cup.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/cream-dahlia-cup.jpg",
     "facts": [
       [
         "Flowers",
@@ -193,8 +193,8 @@
       "Medium hand-tied",
       "6 to 8 days"
     ],
-    "tint": "#f3e1e3",
-    "image": "assets/images/items/wine-market-tie.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/wine-market-tie.jpg",
     "facts": [
       [
         "Flowers",
@@ -251,8 +251,8 @@
       "Small glass jar",
       "4 to 5 days"
     ],
-    "tint": "#f9e8da",
-    "image": "assets/images/items/peach-orchard-jar.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/peach-orchard-jar.jpg",
     "facts": [
       [
         "Flowers",
@@ -309,8 +309,8 @@
       "Large hand-tied",
       "5 to 6 days"
     ],
-    "tint": "#f4f1e3",
-    "image": "assets/images/items/white-meadow-tie.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/white-meadow-tie.jpg",
     "facts": [
       [
         "Flowers",
@@ -367,8 +367,8 @@
       "Bunch 45 cm",
       "12 months"
     ],
-    "tint": "#f0e0d8",
-    "image": "assets/images/items/dried-rose-bunch.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/dried-rose-bunch.jpg",
     "facts": [
       [
         "Flowers",
@@ -425,8 +425,8 @@
       "Round hat box",
       "4 to 6 days"
     ],
-    "tint": "#f8e5dc",
-    "image": "assets/images/items/spring-mixed-box.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/spring-mixed-box.jpg",
     "facts": [
       [
         "Flowers",

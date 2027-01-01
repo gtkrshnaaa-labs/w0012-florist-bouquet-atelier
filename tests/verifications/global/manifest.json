@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-16T21:51:08.776501Z",
-  "project": "Vine & Velvet Floral Atelier",
-  "packages": [
+  "project": "w0012-florist-bouquet-atelier",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:02:27.325Z",
+  "screenshots": [
     {
-      "id": "task-002-florist-bouquet-atelier",
-      "path": "tasks/task-002-florist-bouquet-atelier",
-      "revision": 2,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "4405c1f50b0e165e8f9617068069e8163300ca16f88fb65f30cfe144b8196029"
+      "id": "01",
+      "file": "screenshots/w0012-florist-bouquet-atelier/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 123158,
+      "sha256": "81c0f9f31b91a062d863ac4c00559db8c7580148b926de937a50a41618a5ecf0"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0012-florist-bouquet-atelier/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 457069,
+      "sha256": "f48a8c0ff983a895930bd4d14e2c3415097fbde6743d0099766164a1a82243eb"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0012-florist-bouquet-atelier/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/bouquets.html)",
+      "bytes": 384789,
+      "sha256": "ad70c389eff9339084e8ccd1fdec87c683b573b3c434cf405dd851215b69b134"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0012-florist-bouquet-atelier/05-detail-desktop.jpg",
+      "label": "Item Detail (Velvet Rose Bouquet)",
+      "bytes": 318001,
+      "sha256": "6516189ab34a3bf93c888e655155a107ab8660f5b277da8d5ae354d0974e3ac8"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0012-florist-bouquet-atelier/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 218604,
+      "sha256": "44204cb297d3d49afa479820d4ca3c5864a23622a016a59eafbbed0f18b93d7d"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0012-florist-bouquet-atelier/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/market-morning.html)",
+      "bytes": 143870,
+      "sha256": "cf0446fefe6a3557a54338d6b16bc79a45c18f24814dfe268b27b0f899144ec2"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0012-florist-bouquet-atelier/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 51844,
+      "sha256": "6f0b5625fde549372048c059d4334765e592e10f9a77213044e9819849a1fb69"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0012-florist-bouquet-atelier/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 357963,
+      "sha256": "49a71a54f20069686a0cffaf263b50d85dee5f8e3e7dd8cd9958d5a618c7ac2f"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 11,
-    "tests_total": 11,
-    "accessibility_violations": 0
-  },
-  "seal": "a43e77e18f1a3bf7c3324825743641ec6e6e43784c5ad4a3936470c3cb892e53"
+  "browserErrors": []
 }
